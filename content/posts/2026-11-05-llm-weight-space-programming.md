@@ -8,7 +8,10 @@ tags: ["llms", "interpretability", "neural-networks"]
 description: "Is 'Weight-Space Programming' genuine abstract reasoning, or is it a clever blend of highly localized math and memorized pattern-matching?"
 ShowToc: true
 math: true
+canonicalURL: "https://arxiv.org/abs/2611.08070"
 ---
+
+> This is an early version of work now on arXiv: [arXiv:2611.08070](https://arxiv.org/abs/2611.08070). Please cite the paper, not this post.
 
 ![An isometric diagram of five neural network layers where only the first and last layers are sharply inspected, while a frog stencil is held over a satellite forest patch.](/images/dwsp/image-1-hero.jpg)
 
@@ -309,14 +312,12 @@ Rikiya Takehi, Jayden Teoh, Alex Zhang, and Omar Khattab. [*Sparks of Weight-Spa
 ## Cite this Article
 
 ```bibtex
-@misc{ahmed2026llmweights,
-  title        = {{Can an {LLM} Actually Reason and Program about Neural Network's Weights or is it just memorization on steroids? {Exploring} 'Weight-Space Programming'}},
-  author       = {Ahmed, Nazmus Sakib},
-  year         = {2026},
-  month        = nov,
-  howpublished = {\url{https://sakibbai.com/posts/2026-11-05-llm-weight-space-programming/}},
-  note         = {Blog post, Latent Space}
+@misc{ahmed2026weightspace,
+  title         = {Can an {LLM} Actually Reason and Program about Neural Network's Weights or is it just memorization on steroids? {Exploring} ``Weight-Space Programming''},
+  author        = {Ahmed, Nazmus Sakib},
+  year          = {2026},
+  eprint        = {2611.08070},
+  archivePrefix = {arXiv},
+  url           = {https://arxiv.org/abs/2611.08070}
 }
 ```
-
-
